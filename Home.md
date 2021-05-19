@@ -4,12 +4,19 @@ Wednesday 19th May
 
 10.00 Group 2 
 
+https://drive.google.com/file/d/1oHSpnqSwFH68UA2TChTeysy_K742DnUq/view
+
 10.30 Group 5 
+
 https://www.youtube.com/watch?v=iwWAoV8vFGg
 
 11.00 Group 6 
 
+https://drive.google.com/file/d/1QfVjft9zJwOW3gUcmvAUKXlliOiLRiUu/view
+
 11.30 Group 18 
+
+https://www.youtube.com/watch?v=YJJZyQVbW5U
 
 Lunch 
 
