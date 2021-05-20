@@ -58,12 +58,16 @@ https://www.dropbox.com/s/0xe4boz8ymmgqwf/Group%207%20presentation%20video_03.mp
 
 10.30 Group 8 
 
-
+https://www.youtube.com/watch?v=fg4UPd5E_Wk&t=6s
 
 11.00 Group 17
+
+https://www.youtube.com/watch?v=E-iAuQ49JmY
  
 11.30 Group 19
  
+
+
  Lunch 
 
 13.00 Group 3 
