@@ -26,17 +26,26 @@ https://www.youtube.com/watch?v=RVLGbmt4cfo&list=PLvzJFK_XiHEZ64cbAp4QhewUskygSs
 
 13.30 Group 9 
 
+
 14.00 Group 10 
 
-https://liveuclac-my.sharepoint.com/personal/ucfncab_ucl_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fucfncab%5Fucl%5Fac%5Fuk%2FDocuments%2FUCL%2FData%20Viz%2FGroup%20Project%2FFinal%20Presentation%2FGroup%2010%20%2D%20Digital%20Visualisation%20Presentation%2Emp4&parent=%2Fpersonal%2Fucfncab%5Fucl%5Fac%5Fuk%2FDocuments%2FUCL%2FData%20Viz%2FGroup%20Project%2FFinal%20Presentation&originalPath=aHR0cHM6Ly9saXZldWNsYWMtbXkuc2hhcmVwb2ludC5jb20vOnY6L2cvcGVyc29uYWwvdWNmbmNhYl91Y2xfYWNfdWsvRWNQUy1fenVUaXhCa2FjMS1Xbkx2WlVCMWFzQkJYMjNpd1daVkF2SzRiR0RDdz9ydGltZT1jRWtNUjhnYTJVZw
+
 
 Break 
 
+https://www.dropbox.com/s/0xe4boz8ymmgqwf/Group%207%20presentation%20video_03.mp4?dl=0
+
 15.00 Group 13 
+
+https://web.microsoftstream.com/video/8a6cdd69-cd03-49e4-bcf8-ee6f39b7aff1?list=studio
 
 15.30 Group 14 
 
+https://www.youtube.com/watch?v=vijGwddDARo&feature=youtu.be
+
 16.00 Group 16
+
+https://www.youtube.com/watch?v=sFyP3B7jyHM
 
 ---
 
@@ -44,7 +53,11 @@ Thursday 20th May
 
 10.00 Group 7 
 
+https://www.dropbox.com/s/0xe4boz8ymmgqwf/Group%207%20presentation%20video_03.mp4?dl=0
+
 10.30 Group 8 
+
+
 
 11.00 Group 17
  
