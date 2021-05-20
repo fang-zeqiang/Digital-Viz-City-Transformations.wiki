@@ -66,15 +66,19 @@ https://www.youtube.com/watch?v=E-iAuQ49JmY
  
 11.30 Group 19
  
-
+https://www.youtube.com/watch?v=rvkhT0Mrb6U&t=2s
 
  Lunch 
 
 13.00 Group 3 
 
+https://www.dropbox.com/s/ex2wq4xfsldl8s1/dviz-group3.mp4?dl=0
+
 13.30 Group 4 
 
-14.00 Group 11 
+https://drive.google.com/file/d/1wNoiKOMDxLMgYGKdWUmKRfzBsbChCC0S/view
+
+14.00 Group 11
 
  Break 
 
