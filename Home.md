@@ -80,6 +80,8 @@ https://drive.google.com/file/d/1wNoiKOMDxLMgYGKdWUmKRfzBsbChCC0S/view
 
 14.00 Group 11
 
+https://www.dropbox.com/s/ksy0dagzgh3u79h/DigViz_fv.mp4?dl=0
+
  Break 
 
 15.00 Group 12 
