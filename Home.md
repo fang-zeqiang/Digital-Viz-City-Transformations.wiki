@@ -86,4 +86,8 @@ https://www.dropbox.com/s/ksy0dagzgh3u79h/DigViz_fv.mp4?dl=0
 
 15.00 Group 12 
 
+https://web.microsoftstream.com/video/e201d56c-6f09-48ec-a7ae-7dd042f03f71
+
 15.30 Group 15
+
+https://www.youtube.com/watch?v=pC8hPBzswTw
