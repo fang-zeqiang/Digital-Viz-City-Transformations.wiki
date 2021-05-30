@@ -1,7 +1,7 @@
 Friend link
 
 - [Group 15](https://casa-ucl.github.io/casa0003_group15.github.io/)
-- [GROUP 12](https://hiphopzeus.github.io/#page1)
+- [Group 12](https://hiphopzeus.github.io/#page1)
 - [Group 11](https://climate-change-and-city-transformation.github.io/)
 
 Welcome to the Digital-Viz-City-Transformations wiki!
