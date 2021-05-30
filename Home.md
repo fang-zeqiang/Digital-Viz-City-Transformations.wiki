@@ -1,8 +1,9 @@
 Friend link
 
-- [Group 15](https://casa-ucl.github.io/casa0003_group15.github.io/)
-- [Group 12](https://hiphopzeus.github.io/#page1)
-- [Group 11](https://climate-change-and-city-transformation.github.io/)
+- [Group 15](https://casa-ucl.github.io/casa0003_group15.github.io/) #Modern theme #Good business sense
+- [Group 12](https://hiphopzeus.github.io/#page1) #Good design of website
+- [Group 11](https://climate-change-and-city-transformation.github.io/) #Amazing Effect(Map -> Scatter)
+- [Group 7](https://qiu90s.github.io/CASA0003_Visualisation_Group_7/Website/index.html) #Shanghai #Cool animation(Home page)
 
 Welcome to the Digital-Viz-City-Transformations wiki!
 
